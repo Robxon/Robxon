@@ -10,8 +10,8 @@ I also work directly with small businesses to design and build websites and web 
 
 ## Selected work
 
-**[Refactoring Plotly Dash callbacks](https://github.com/Robxon/dash_example)**  
-How do you separate calculations from a dashboard without changing what users see? This [worked example](https://github.com/Robxon/dash_example/blob/main/visualization_extraction/example/README.md) uses synthetic order data and regression tests to compare tables, charts and alerts before and after refactoring.
+**[Refactoring Plotly Dash callbacks](https://github.com/Robxon/dash-callback-extraction)**  
+How do you separate calculations from a dashboard without changing what users see? This [worked example](https://github.com/Robxon/dash-callback-extraction/blob/main/visualization_extraction/example/README.md) uses synthetic order data and regression tests to compare tables, charts and alerts before and after refactoring.
 
 **[Gesture-controlled interface](https://github.com/Robxon/Gesture-Controlled-Website)**  
 A Django application that uses OpenCV and MediaPipe to track the distance between your thumb and index finger. Moving them apart vertically enlarges the video on screen.
